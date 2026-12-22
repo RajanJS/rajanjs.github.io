@@ -10,9 +10,11 @@ tags:
   - Medical Device
 ---
 
-_I changed the name of this project and left out the client. The work described is real._
+_I changed the name of this project and left out the client. The pictures are illustrations, and the work described is real._
 
-![Drawing of an ECG line with a red heart above it](/assets/img/project/wearable-ecg/ecg-line.svg)
+![Illustration in three steps: a clinic picks a recording length, a phone shows a recording with an ECG trace and a progress bar, then a notification says the recording is complete](/assets/img/project/wearable-ecg/how-it-works.webp)
+
+*Illustration made for this page, with made-up data. It is not the real app.*
 
 ## Problem
 
@@ -28,6 +30,8 @@ I joined an existing codebase for this feature, so I started by tracing how a re
 - **Automatic completion.** The app's background sync checks whether the time is up. If it is, the app ends the recording. A plain timer isn't enough, because the phone may pause the app.
 - **Phone and server agree.** The app stores data on the phone first. When a recording completes, the app updates its local record and tells the server, using the API that already existed.
 - **A clear message.** The patient gets a notification when the recording is complete, so they aren't left guessing.
+
+![Illustration of four steps: the time runs out while the app is paused, the app syncs in the background, the recording ends on the phone and the server, and the patient gets a notification](/assets/img/project/wearable-ecg/background-check.webp)
 
 ## What health tech changed about the work
 
