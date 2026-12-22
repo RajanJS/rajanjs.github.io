@@ -2,7 +2,7 @@
 layout: project
 title: "Wearable ECG app"
 description: "Letting clinics set how long a wearable ECG patch records, across a React Native app, a Django backend and a Bluetooth device."
-image: "/assets/img/project/wearable-ecg/screens.png"
+image: "/assets/img/project/wearable-ecg/ecg-line.svg"
 sort_order: 2
 tags:
   - React Native
@@ -12,9 +12,7 @@ tags:
 
 _I changed the name of this project and left out the client. The work described is real._
 
-![Two app screens, one showing a recording in progress with heart rate and an ECG trace, the other a symptom checklist](/assets/img/project/wearable-ecg/screens.png)
-
-*App screens with sample data, cropped to leave out the product name.*
+![Drawing of an ECG line with a red heart above it](/assets/img/project/wearable-ecg/ecg-line.svg)
 
 ## Problem
 
