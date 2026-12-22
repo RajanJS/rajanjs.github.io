@@ -1,8 +1,8 @@
 ---
 layout: project
-title: "PulseTape ECG monitoring"
-description: "PulseTape is a medical ECG monitoring app connecting patients, clinics, and BLE hardware through mobile recording, secure sync, and report workflows."
-image: "/assets/img/project/pulse-tape/pulse-tape-thumbnail.png"
+title: "Wearable ECG app"
+description: "A medical ECG monitoring app connecting patients, clinics, and BLE hardware through mobile recording, secure sync, and report workflows."
+image: "/assets/img/project/wearable-ecg/screens.png"
 sort_order: 2
 tags:
   - React Native
@@ -10,13 +10,11 @@ tags:
   - Medical Device
 ---
 
+*I changed the name of this project and left out the client. The work described is real.*
+
 ## Context
 
-
-PulseTape is a medical ECG monitoring platform for patients using a BLE-connected hardware patch and clinics managing cardiac recording workflows. The system combines a React Native mobile app, a Django backend, local-first data capture, and third-party ECG analysis integrations. Its core problem is collecting reliable sensor data from constrained hardware, keeping the patient workflow clear, and syncing clinically useful data back to the server.
-
-
-![PulseTape recording screen](/assets/img/project/pulse-tape/pulse-tape-thumbnail.png)
+This is a medical ECG monitoring platform for patients using a BLE-connected hardware patch and clinics managing cardiac recording workflows. The system combines a React Native mobile app, a Django backend, local-first data capture, and third-party ECG analysis integrations. Its core problem is collecting reliable sensor data from constrained hardware, keeping the patient workflow clear, and syncing clinically useful data back to the server.
 
 ## My Role
 
@@ -33,9 +31,7 @@ My contributions included:
 
 ## Feature Screens
 
-![PulseTape recording screen](/assets/img/project/pulse-tape/recording-screen.png)
-
-![PulseTape symptom reporting](/assets/img/project/pulse-tape/symptom.png)
+![Two app screens: an ECG recording in progress with heart rate, and a symptom checklist](/assets/img/project/wearable-ecg/screens.png)
 
 ## Technical Challenges
 

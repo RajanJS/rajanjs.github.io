@@ -4,14 +4,16 @@ title: Resume
 subtitle: Senior React Native Engineer and Mobile Architect
 permalink: /cv/resume
 share-title: Rajan Maharjan Resume | Senior React Native Engineer
-share-description: Resume of Rajan Maharjan, Senior React Native Engineer and Mobile Architect with experience in AI-assisted mobile products, native integration, payments, and real-time systems.
+share-description: Resume of Rajan Maharjan, Senior React Native Engineer and Mobile Architect with experience in clean energy and IoT, fintech, healthcare, and enterprise field sales.
 ---
 
 <section class="resume-page-intro">
   <p>
-    Senior Mobile Engineer with 9+ years of experience architecting and shipping mobile applications across clean energy,
-    fintech, IoT, education, and consumer products. I specialize in React Native platform modernization, native iOS and
-    Android integration, AI-assisted workflows, payment systems, and release infrastructure that improves delivery quality.
+    Senior React Native engineer and mobile architect with 9+ years shipping production mobile and full-stack apps in
+    clean energy and IoT, fintech, healthcare and enterprise field sales. I own the mobile platform end to end:
+    architecture, native Swift/Kotlin integration, automated testing, CI/CD, staged rollouts and production reliability.
+    My work includes Bluetooth and Wi-Fi device setup, Stripe, Apple Pay and Google Pay subscriptions, and offline-first
+    field apps. I use AI-assisted tools daily.
   </p>
   <div class="home-cta-row">
     <a class="home-primary-cta" href="/assets/resources/cv/rajan-maharjan-resume.pdf" target="_blank" rel="noopener noreferrer">Open PDF Resume</a>
@@ -20,79 +22,85 @@ share-description: Resume of Rajan Maharjan, Senior React Native Engineer and Mo
   </div>
 </section>
 
-## Core Strengths
+## Core Skills
 
-- React Native New Architecture, platform modernization, and app architecture
-- Swift and Kotlin integration for native features and performance-sensitive modules
-- AI-assisted workflows, real-time streaming, and product automation
-- Stripe, Apple Pay, Google Pay, Firebase, analytics, and product infrastructure
-- Fastlane, GitHub Actions, release engineering, and CI/CD optimization
-- Crash stability, observability, profiling, and production debugging
-- Cross-functional leadership, mentoring, and delivery ownership
-
-## Selected Wins
-
-- Saved approximately **$150K annually** by implementing a high-performance multi-code scanning workflow in React Native.
-- Reduced **deployment time by 30%** and **CI billing minutes by 25%** through automation and pipeline optimization.
-- Supported products serving **65K+ homeowners** and **5K+ field technicians** in the clean energy space.
-- Improved system efficiency by **20%** through stronger IoT commissioning flows using BLE and Wi-Fi connected devices.
-- Built AI-assisted and real-time customer workflows that reduce manual effort and improve decision support.
+- **Mobile:** React Native (New Architecture, Fabric, TurboModules, JSI, Hermes), TypeScript, JavaScript, React, Swift and Kotlin native modules, Expo, accessibility (WCAG)
+- **Testing:** Jest, React Native Testing Library, Detox, Maestro, end-to-end mobile flow automation
+- **Delivery:** GitHub Actions, Fastlane, EAS Build, Harness, TestFlight, feature flags (Split, LaunchDarkly)
+- **APIs and data:** GraphQL, REST, BFF, Node.js, Python, AWS, Firebase, offline-first storage (SQLite, MMKV)
+- **Devices and payments:** Bluetooth Low Energy (BLE), Wi-Fi devices, GPS, Stripe, Apple Pay, Google Pay
+- **Production and security:** Sentry, Crashlytics, Datadog, Dynatrace, Xcode Instruments, Android Profiler, OAuth
+- **AI-assisted development:** Claude Code, GitHub Copilot, Cursor
 
 ## Experience
 
-### Solo Technologies, Inc. | Senior Mobile Engineer
-**July 2025 - Present**
+### Senior Software Engineer (Full Stack)
+**Southern Glazer's Wine & Spirits \| Seattle, WA \| Jun 2026 – Present**
 
-- Leading mobile architecture and multi-phase React Native platform modernization.
-- Designing AI-assisted customer workflows using real-time streaming and agent-driven experiences.
-- Owning build systems, release readiness, and performance-sensitive native integrations.
-- Working across subscriptions, payments, observability, and production reliability.
+Internal field-sales platform: a React Native mobile app backed by a GraphQL/BFF layer on AWS.
 
-### SunStrong Management LLC | Senior Software Engineer
-**October 2024 - July 2025**
+- Ship production features across React Native, TypeScript, GraphQL/BFF and AWS, including offline-first behavior, feature-flag rollouts and release automation.
+- Run staged rollouts with Split feature flags and a CI/CD release path (EAS Build, Harness, TestFlight), with automated tests and linting in the pipeline.
+- Diagnose cross-stack production issues with Dynatrace, Adobe Analytics and AI-assisted analysis.
+- Use Claude Code and GitHub Copilot daily for implementation, refactoring, test generation, debugging and PR review, then harden generated code for API contracts, performance and edge cases.
+- Build internal Claude Code skills and commands covering the ticket lifecycle (investigate, plan, implement, verify, review), and run evals to improve their output.
+- Turn ambiguous field-sales requirements into shipped features with product, design and QA.
 
-- Helped stabilize and transition mobile platforms through post-acquisition infrastructure, branding, and integration changes.
-- Preserved observability, analytics continuity, and critical user workflows during organizational change.
+### Senior React Native Engineer
+**Solo Technologies \| Seattle, WA \| Jul 2025 – May 2026**
 
-### SunPower Corporation | React Native Mobile Engineer
-**May 2022 - October 2024**
+- Led mobile architecture and a multi-phase React Native modernization, including native iOS integration with Swift and Xcode for performance-critical modules.
+- Resolved complex iOS and Android production issues with Xcode Instruments and Android Profiler, improving crash stability and runtime performance.
+- Owned mobile build systems, dependency alignment and release readiness across iOS and Android toolchains, improving build stability and developer velocity.
+- Implemented mobile observability, background-safe location tracking and battery-aware mileage computation.
+- Architected subscription and payment systems with Stripe, Apple Pay, Google Pay, Firebase, Braze and AppsFlyer, supporting fraud detection.
+- Designed AI-assisted customer workflows with real-time streaming (SSE) for agent-driven scheduling.
+- Mentored engineers on performance tuning, Fastlane, CI/CD automation and React Native practices.
 
-- Led development of commissioning and monitoring applications for customers, dealers, and installers.
-- Delivered device-connected workflows using BLE, Wi-Fi, scanner integrations, and reliable offline-aware patterns.
-- Improved delivery speed, CI/CD efficiency, and firmware-adjacent user workflows.
+### Senior Software Engineer
+**SunStrong Management LLC (acquired SunPower assets) \| Austin, TX \| Oct 2024 – Jul 2025**
 
-### Kent State University | Graduate Student Developer
-**January 2021 - May 2022**
+- Led post-acquisition platform transition work: infrastructure migration, rebranding and backend integrations, while maintaining production continuity.
+- Coordinated with DevOps, security and backend teams on cloud services, access controls and identity management, in line with new policy and compliance requirements.
+- Migrated analytics, monitoring and integrations, preserving observability through the ownership change.
 
-- Built immersive and educational web and mobile applications for NSF-funded research initiatives.
-- Contributed to XRi and other learning-focused products using React, React Native, Python, and Babylon.js.
+### React Native Mobile Engineer
+**SunPower Corporation \| Austin, TX \| May 2022 – Oct 2024**
 
-### BitsBeat IT Solution / Oyster Financial | Senior Software Engineer
-**April 2019 - January 2021**
+- Led development of React Native commissioning and monitoring apps (ProConnect, mySunPower) for customers, dealers and installers, simplifying onboarding.
+- Rebuilt IoT commissioning flows for efficiency, with reliable integration with Bluetooth Low Energy and Wi-Fi devices.
+- Partnered with firmware engineers to resolve device-side issues and modernize the firmware update workflow, shortening commissioning.
+- Implemented automated testing and optimized GitHub Actions CI/CD, reducing deployment time and CI cost.
+- Built a high-performance multi-QR/barcode scanner in React Native that lowered operating costs.
+- Designed resilient workflows for intermittent connectivity and device latency in the field.
+- Modernized legacy Cordova apps, reducing maintenance effort.
 
-- Led customer-facing web and mobile fintech product work for freelancers, startups, and SMBs in Mexico.
-- Worked across frontend leadership, product coordination, and high-quality implementation.
+### Graduate Student Developer (Full Scholarship, NSF-Funded)
+**Kent State University \| Kent, OH \| Jan 2021 – May 2022**
 
-## Skills
+- Built full-stack web and mobile apps for NSF-funded STEM learning research, including the XRi extended-reality platform, with React, React Native, Python and Babylon.js.
 
-### Mobile and Frontend
+### Senior Software Engineer, Oyster Financial (embedded full-time contract)
+**BitsBeat IT Solution \| Lalitpur, Nepal \| Apr 2019 – Jan 2021**
 
-React Native, React, TypeScript, JavaScript, Next.js, Swift, Kotlin, React Navigation, Redux Toolkit, Zustand, Context API
+- Led the Credit Frontend team building Oyster's credit web and mobile apps for freelancers, startups and SMBs in Mexico, aligned with business and regulatory requirements.
+- Integrated backend APIs with partner teams and improved quality through code reviews and technical guidance.
 
-### AI and Real-Time Systems
+### Senior React Native Developer
+**BitsBeat IT Solution \| Lalitpur, Nepal \| Dec 2018 – Apr 2019**
 
-OpenAI-adjacent workflows, prompt engineering, Claude Code, Cursor, GitHub Copilot, Server-Sent Events, ML Kit, TensorFlow.js, agentic workflows
+- Built React Native apps such as XcelTrip, managed App Store and Google Play releases, and led developers.
 
-### Backend and Product Infrastructure
+### Earlier Experience, Nepal
+**Nov 2014 – Sep 2018**
 
-Node.js, Express.js, Python, Django, Ruby on Rails, REST APIs, GraphQL, Stripe, Firebase, Braze, AppsFlyer
-
-### Delivery, Quality, and Observability
-
-Fastlane, GitHub Actions, Docker, Jest, RNTL, Detox, Maestro, Sentry, Crashlytics, Datadog, release validation
+- Senior JavaScript Developer, Peace Nepal DOT Com (Dec 2016 – Sep 2018): on-demand house call and scheduling apps for U.S. healthcare clients with React, React Native and Node.js; AWS infrastructure.
+- JavaScript Developer, Spark Technology (Sep 2015 – Dec 2016): web and IoT-integrated apps, real-time GPS tracking for public safety.
+- Database Engineer, Oval Analytics (Nov 2014 – Sep 2015): data mart pipelines and automated ingestion.
 
 ## Education
 
-- Doctor of Business Administration (in progress), Westcliff University
-- M.S. in Computer Science, Kent State University
-- B.S. in Computer Engineering, Kantipur Engineering College
+- M.S. in Computer Science, Kent State University, Kent, OH, May 2022
+- B.S. in Computer Engineering, Kantipur Engineering College (affiliated with IOE), Lalitpur, Nepal, Dec 2014
+- Doctor of Business Administration (DBA), in progress, Westcliff University, Irvine, CA
+- Course certificates: React Native, Kubernetes
