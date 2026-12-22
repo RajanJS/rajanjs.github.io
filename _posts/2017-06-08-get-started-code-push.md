@@ -191,12 +191,16 @@ For Android:
 code-push release-react AwesomeApp android
 ```
 
-![Code Push Example](/assets/img/post/code-push/code-push-example.webp)
-<p align="center">
-  <small>Figure 1: Code Push Example</small>
-</p>
+The output looks like this (trimmed):
 
-It should show upload successful as image above.
+```text
+Releasing update contents to CodePush:
+
+Upload progress:[==================================================] 100% 0.0s
+Successfully released an update to the "Staging" deployment of the "AwesomeApp" app.
+```
+
+It should show upload successful as above.
 
 Bring the app to foreground, and it should still be the same (though it has now fetched the update).
 
@@ -233,10 +237,7 @@ Debug with running simulator
 code-push debug ios
 ```
 
-![Code Push Example](/assets/img/post/code-push/code-push-debug-ios.webp)
-<p align="center">
-  <small>Figure 2: Code Push Debug iOS output</small>
-</p>
+The log prints a `Loading JS bundle from ...` line each time the app loads a bundle.
 
 
 #### For Android:
@@ -248,10 +249,16 @@ Debug with with connected android device with app running.
 code-push debug android
 ```
 
-![Code Push Example](/assets/img/post/code-push/code-push-debug-android.webp)
-<p align="center">
-  <small>Figure 3: Code Push Debug Android output</small>
-</p>
+The log shows each step of the sync:
+
+```text
+Checking for update.
+Downloading package.
+Installing update.
+Restarting app
+Reporting CodePush update success
+App is up to date.
+```
 
 
 <p>&nbsp;</p>
@@ -269,13 +276,13 @@ code-push deployment history AwesomeApp Staging
 
 ![Code Push Example](/assets/img/post/code-push/deployment-history.webp)
 <p align="center">
-  <small>Figure 4: Deyloyment history</small>
+  <small>Figure 1: Deyloyment history</small>
 </p>
 
 
 ![Code Push Example](/assets/img/post/code-push/history-with-error.webp)
 <p align="center">
-  <small>Figure 5: Deyloyment history with error</small>
+  <small>Figure 2: Deyloyment history with error</small>
 </p>
 
 <p>&nbsp;</p>
