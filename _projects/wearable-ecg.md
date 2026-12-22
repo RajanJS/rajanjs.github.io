@@ -1,7 +1,7 @@
 ---
 layout: project
 title: "Wearable ECG app"
-description: "A medical ECG monitoring app connecting patients, clinics, and BLE hardware through mobile recording, secure sync, and report workflows."
+description: "Letting clinics set how long a wearable ECG patch records, across a React Native app, a Django backend and a Bluetooth device."
 image: "/assets/img/project/wearable-ecg/screens.png"
 sort_order: 2
 tags:
@@ -10,57 +10,47 @@ tags:
   - Medical Device
 ---
 
-*I changed the name of this project and left out the client. The work described is real.*
+_I changed the name of this project and left out the client. The work described is real._
 
-## Context
+![Two app screens, one showing a recording in progress with heart rate and an ECG trace, the other a symptom checklist](/assets/img/project/wearable-ecg/screens.png)
 
-This is a medical ECG monitoring platform for patients using a BLE-connected hardware patch and clinics managing cardiac recording workflows. The system combines a React Native mobile app, a Django backend, local-first data capture, and third-party ECG analysis integrations. Its core problem is collecting reliable sensor data from constrained hardware, keeping the patient workflow clear, and syncing clinically useful data back to the server.
+*App screens with sample data, cropped to leave out the product name.*
 
-## My Role
+## Problem
 
-I worked on a focused recording-duration feature in an existing medical device software stack. I reviewed the mobile, backend, API, admin, and test architecture before implementing the change.
+The product is a wearable ECG patch. The patient wears it, a phone app receives the recording over Bluetooth, and the clinic gets the data.
 
-My contributions included:
+Clinics needed to decide how long a patient's recording should run, and the recording had to finish by itself when that time was up. That sounds like a timer, but the state lives on both the phone and the server, and the phone can't promise exactly when it will run code in the background.
 
-- added clinic/admin-controlled recording duration behavior with a conservative default
-- connected duration data through the existing backend schema and generated mobile API types
-- implemented automatic recording completion in the mobile background sync flow
-- updated local Drizzle state and server-side study state through the existing end-study API
-- added patient notification behavior when recording completes
-- expanded backend and React Native test coverage for the new workflow
+## Built
 
-## Feature Screens
+I joined an existing codebase for this feature, so I started by tracing how a recording moves through the mobile app, the backend and the tests. Then I kept the change small:
 
-![Two app screens: an ECG recording in progress with heart rate, and a symptom checklist](/assets/img/project/wearable-ecg/screens.png)
+- **The clinic decides.** Clinic admins can set how long a recording runs. If they don't, a conservative default applies.
+- **Automatic completion.** The app's background sync checks whether the time is up. If it is, the app ends the recording. A plain timer isn't enough, because the phone may pause the app.
+- **Phone and server agree.** The app stores data on the phone first. When a recording completes, the app updates its local record and tells the server, using the API that already existed.
+- **A clear message.** The patient gets a notification when the recording is complete, so they aren't left guessing.
 
-## Technical Challenges
+## What health tech changed about the work
 
-- coordinating patient-facing mobile behavior with server-side study lifecycle state
-- handling BLE-connected device workflows where app foreground/background timing is not fully deterministic
-- preserving the existing local-first SQLite sync model while updating remote Django records
-- using type-safe API generation without adding redundant schema or endpoint changes
-- keeping medical-workflow copy and behavior conservative where documentation ownership was outside the code change
+- **The patient stays in control.** Ending a recording by hand still works exactly as before.
+- **Wording and behavior stay conservative.** In a medical product, a small change in what the app says or does can also affect the instructions that come with it.
+- **A smaller change is a safer change.** I reused what was already built and tested, instead of adding new parts.
+
+## Result
+
+Recordings complete on their own at the length the clinic set, and ending or uploading one by hand still works.
+
+I added tests on both sides. The backend tests cover the default and the values the app receives. The mobile tests cover the three cases that matter: time is up, already ended, and not yet.
 
 ## Stack
 
-- React Native and Expo
-- TypeScript
-- Expo Router and React Navigation
-- Drizzle ORM with SQLite for local mobile persistence
-- Django and Django Ninja
-- PostgreSQL
-- openapi-fetch and generated API types
-- BLE integration with react-native-ble-plx
-- Jest, pytest, Ruff, mypy, and GitHub Actions
+- React Native, Expo and TypeScript
+- SQLite on the phone
+- Django and PostgreSQL, with a REST API
+- Bluetooth Low Energy
+- Jest and pytest
 
-## Outcomes
+## Evidence
 
-- Delivered automatic session completion for configured recording durations
-- Preserved the existing manual end-recording and upload flows
-- Added backend tests covering duration defaults and `/mobile/me` API exposure
-- Added mobile tests covering expired, already-ended, and not-yet-expired recording states
-- Documented validation limits around iOS background scheduling and external IFU updates
-
-## What This Proves
-
-This project shows I can enter a complex regulated-domain codebase, trace behavior across mobile, backend, data sync, and tests, then ship a scoped change without widening risk. I can balance patient UX, API contracts, persistence, and validation discipline in systems where correctness matters more than novelty.
+I left the product name out, so there is no public link for this one. I'm happy to talk through my part of the work and its trade-offs.
