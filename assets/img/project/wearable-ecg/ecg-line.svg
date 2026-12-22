@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Drawing of an ECG line with a heart">
+  <rect width="1600" height="900" fill="#dbeafe"/>
+  <path d="M0 520H460l40-50 40 50h60l30 40 55-300 60 420 45-160h70l50-70 50 70H1600" fill="none" stroke="#1d4ed8" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M1130 380c-70-50-90-85-90-120a48 48 0 0 1 90-22 48 48 0 0 1 90 22c0 35-20 70-90 120z" fill="#dc2626"/>
+</svg>
