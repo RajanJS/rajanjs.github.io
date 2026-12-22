@@ -41,17 +41,21 @@ I’ve worked on products where reliability matters as much as feature velocity,
 
 ## Recent Experience
 
+### Southern Glazer's Wine & Spirits
+
+I currently work as a Senior Software Engineer (Full Stack) on an internal field-sales app, built in React Native on a GraphQL and AWS backend. I ship features that keep working offline, roll them out behind feature flags, and build the Claude Code skills we use from ticket to review.
+
 ### Solo Technologies
 
-I currently work as a Senior Mobile Engineer, leading mobile architecture and platform modernization work across iOS and Android. My recent focus includes AI-assisted customer workflows, real-time streaming experiences, subscription and payment flows, observability, release readiness, and performance-focused native integrations.
+Before that, I was a Senior React Native Engineer, leading mobile architecture and platform modernization work across iOS and Android. My focus included AI-assisted customer workflows, real-time streaming experiences, subscription and payment flows, observability, release readiness, and performance-focused native integrations.
 
 ### SunStrong and SunPower
 
-Before that, I helped build and evolve mobile products in the solar and storage space for both field technicians and homeowners. That work included commissioning flows, BLE and Wi-Fi device integration, scanner workflows, firmware-adjacent coordination, CI/CD automation, and production support for systems used at meaningful scale.
+Earlier, I helped build and evolve mobile products in the solar and storage space for both field technicians and homeowners. That work included commissioning flows, BLE and Wi-Fi device integration, scanner workflows, firmware-adjacent coordination, CI/CD automation, and production support for systems used at meaningful scale.
 
 ### Oyster, XRi, and Earlier Product Work
 
-Earlier in my career, I led and contributed to fintech, education, nonprofit, healthcare-adjacent, and GPS-connected products. Those projects strengthened my ability to move between product strategy, implementation, and delivery while adapting to different industries and technical constraints.
+Before SunPower, I led and contributed to fintech, education, nonprofit, healthcare-adjacent, and GPS-connected products. At Oyster, I led the Credit Frontend team of five engineers. Those projects strengthened my ability to move between product strategy, implementation, and delivery while adapting to different industries and technical constraints.
 
 ## How I Work
 

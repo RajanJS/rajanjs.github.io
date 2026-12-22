@@ -54,7 +54,7 @@ This product space had real operational constraints:
 - customer apps needed clear data visualization and stable performance
 - release quality mattered because product issues affected real installations and support operations
 
-One especially meaningful technical win was building a high-performance multi-code scanning workflow in React Native, which removed hardware dependencies and saved approximately **$150K annually**.
+One especially meaningful technical win was building a high-performance multi-code scanning workflow in React Native, which removed a dependency on separate hardware.
 
 ## Stack
 ![mySunPower Web](/assets/img/project/sunpower/web.png)
@@ -71,11 +71,9 @@ One especially meaningful technical win was building a high-performance multi-co
 ## Outcomes
 
 
-
-- Supported products used by **65K+ homeowners** and **5K+ dealer technicians**
-- Improved overall system efficiency by **20%** through stronger IoT commissioning flows
-- Reduced deployment time by **30%**
-- Reduced CI billing minutes by **25%**
+- **Onboarding time fell 40%** after the UX and platform work I led
+- **Commissioning time fell 15%** after the work with the firmware engineers on device problems and the update flow
+- **Deployment time fell 30% and CI billing minutes fell 25%** after I added automated tests and tuned the pipelines
 - Modernized older mobile code paths to reduce maintenance effort and improve reliability
 
 ## What This Proves
