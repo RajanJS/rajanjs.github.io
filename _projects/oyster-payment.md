@@ -57,7 +57,7 @@ My contributions included:
 ## Outcomes
 
 - Helped launch and evolve a customer-facing fintech platform across mobile and web
-- Contributed to a product serving **50K+ acquired users** and **50M+ pesos transacted**
+- Contributed to a product serving **50K+ acquired users**
 - Supported app quality that maintained **4.5+ store ratings** (with peaks around **4.8**)
 - Helped sustain fast delivery while maintaining a strong quality bar in a high-trust product space
 - Contributed to customer experience tracking with an **8 CSAT** operating signal
