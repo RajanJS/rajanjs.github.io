@@ -184,6 +184,39 @@
             font-weight: 600;
         }
 
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            gap: 12px;
+            margin-bottom: 18px;
+        }
+
+        .video {
+            display: block;
+            width: 100%;
+            background: var(--card);
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            overflow: hidden;
+            text-decoration: none;
+            color: var(--ink);
+        }
+
+        .video img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: var(--tint); }
+        .video b { display: block; padding: 10px 14px; font-size: 0.92rem; }
+
+        .video-lang { font-size: 1rem; margin-bottom: 8px; }
+
+        .follow { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 0.9rem; }
+
+        .follow a {
+            background: var(--tint);
+            text-decoration: none;
+            font-weight: 500;
+            padding: 6px 14px;
+            border-radius: 999px;
+        }
+
         /* The coming-soon switch: only one of the two blocks shows. */
         .coming-soon-block { display: none; text-align: center; padding: 72px 0; }
         .coming-soon-block h2 { font-size: 1.6rem; margin-bottom: 8px; }
@@ -227,6 +260,7 @@
             </section>
 
             <nav class="toc" aria-label="Sections">
+                <a href="#videos" id="videos-link" hidden>Videos</a>
                 <a href="#marriage">Marriage</a>
                 <a href="#marriage-rules">Marriage rules</a>
                 <a href="#maal-guide">Maal guide</a>
@@ -242,6 +276,13 @@
                 <a href="#ad-free">Ad-free</a>
                 <a href="#faq">FAQ</a>
             </nav>
+
+            <!-- Shows by itself once a video has a YouTube id in the list at the bottom of this page. -->
+            <section id="videos" hidden>
+                <h2>Videos</h2>
+                <p class="lead">Short walkthroughs of the app. They open on YouTube.</p>
+                <div id="video-list"></div>
+            </section>
 
             <section id="marriage">
                 <h2>Marriage</h2>
@@ -644,6 +685,15 @@
                 </details>
             </section>
 
+            <section id="follow">
+                <h2>Follow MGPC</h2>
+                <div class="follow">
+                    <a href="https://www.facebook.com/MGPCv2" target="_blank" rel="noopener">Facebook</a>
+                    <a href="https://www.instagram.com/technology.stack" target="_blank" rel="noopener">Instagram</a>
+                    <a href="https://www.tiktok.com/@technologystack" target="_blank" rel="noopener">TikTok</a>
+                </div>
+            </section>
+
             <div class="contact">
                 <b>Still stuck?</b><br>
                 Email <a href="mailto:techstackapps@gmail.com">techstackapps@gmail.com</a>, or use <b>Send Feedback</b> in the app.
@@ -655,6 +705,65 @@
     <footer>
         <a href="/privacy-mgpc">Privacy policy &amp; terms</a> &middot; &copy; Tech Stack Apps
     </footer>
+
+    <script>
+        // To publish a video: upload it to YouTube, then paste its id (the part after
+        // "v=" or "youtu.be/") between the quotes. Videos with no id stay hidden.
+        var VIDEOS = {
+            'English': [
+                { title: 'Marriage', id: '' },        // 1-marriage-en.mp4
+                { title: 'Call Break', id: '' },      // 2-callbreak-en.mp4
+                { title: 'Kitti', id: '' },           // 3-kitti-en.mp4
+                { title: 'Faras', id: '' },           // 4-faras-en.mp4
+                { title: 'Stream a game live', id: '' }, // 5-stream-live-en.mp4
+                { title: 'Features tour', id: '' }    // 6-features-tour-en.mp4
+            ],
+            'नेपाली': [
+                { title: 'म्यारिज', id: '' },          // 7-marriage-ne.mp4
+                { title: 'लाइभ स्कोर', id: '' },       // 8-stream-live-ne.mp4
+                { title: 'एपका सुविधाहरू', id: '' }     // 9-features-tour-ne.mp4
+            ]
+        };
+
+        (function () {
+            var list = document.getElementById('video-list');
+            Object.keys(VIDEOS).forEach(function (language) {
+                var ready = VIDEOS[language].filter(function (video) { return video.id; });
+                if (!ready.length) return;
+
+                var heading = document.createElement('h3');
+                heading.className = 'video-lang';
+                heading.textContent = language;
+
+                var grid = document.createElement('div');
+                grid.className = 'video-grid';
+                ready.forEach(function (video) {
+                    var link = document.createElement('a');
+                    link.className = 'video';
+                    link.href = 'https://www.youtube.com/watch?v=' + video.id;
+                    link.target = '_blank';
+                    link.rel = 'noopener';
+
+                    var image = document.createElement('img');
+                    image.src = 'https://i.ytimg.com/vi/' + video.id + '/hqdefault.jpg';
+                    image.alt = '';
+                    image.loading = 'lazy';
+
+                    var title = document.createElement('b');
+                    title.textContent = video.title;
+
+                    link.append(image, title);
+                    grid.append(link);
+                });
+                list.append(heading, grid);
+            });
+
+            if (list.children.length) {
+                document.getElementById('videos').hidden = false;
+                document.getElementById('videos-link').hidden = false;
+            }
+        })();
+    </script>
 
 </body>
 
