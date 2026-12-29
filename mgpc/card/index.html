@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What's your card today? · MGPC</title>
+  <meta name="description" content="Draw your card of the day in MGPC, the Marriage point calculator.">
+  <meta property="og:title" content="What's your card today?">
+  <meta property="og:description" content="A friend drew theirs. Draw yours in MGPC.">
+  <meta property="og:url" content="https://mrajan.com.np/mgpc/card/">
+  <meta property="og:image" content="https://mrajan.com.np/assets/img/project/mgpc/get-mgpc-feature.jpg">
+  <link rel="icon" href="/favicon.ico">
+  <style>
+    body{margin:0;min-height:100vh;display:flex;justify-content:center;background:linear-gradient(#fbe8e4,#fff9f1 60%) fixed;color:#2e201c;font-family:Poppins,system-ui,sans-serif;text-align:center}
+    main{width:100%;max-width:420px;padding:48px 20px;box-sizing:border-box}
+    h1{font-size:26px;margin:0 0 6px}
+    p{color:#665752;margin:0}
+    .fan{position:relative;height:210px;margin:36px 0}
+    .fan i{position:absolute;left:50%;top:20px;width:92px;height:134px;margin-left:-46px;border-radius:12px;border:4px solid #fff;box-shadow:0 10px 18px -10px #28141070;background:repeating-linear-gradient(45deg,#8a0316,#8a0316 7px,#ae222a 7px,#ae222a 14px);transform-origin:50% 180%}
+    .fan i:nth-child(1){transform:rotate(-24deg)}.fan i:nth-child(2){transform:rotate(-12deg)}.fan i:nth-child(4){transform:rotate(12deg)}.fan i:nth-child(5){transform:rotate(24deg)}
+    [hidden]{display:none!important}
+    a{display:block;border-radius:16px;padding:14px;margin-top:10px;font-weight:600;text-decoration:none;color:#8a0316;border:1px solid #8a0316}
+    a.main{background:#9a0d1e;color:#fff}
+    a.open{border:0;font-weight:500;text-decoration:underline}
+  </style>
+</head>
+<body>
+  <main>
+    <h1>What's your card today?</h1>
+    <p>Your friend drew one. Draw yours in MGPC.</p>
+    <div class="fan" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+    <a id="ios" class="main" href="https://apps.apple.com/app/id1546733404">Download on the App Store</a>
+    <a id="android" href="https://play.google.com/store/apps/details?id=com.marriagecardgamepointcalculator">Get it on Google Play</a>
+    <a class="open" href="mgpc://card">Already installed? Open the app</a>
+  </main>
+  <script>
+    // Show only this phone's store. Computers see both.
+    var ua = navigator.userAgent || '';
+    var ios = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    var android = /Android/i.test(ua);
+    if (ios) document.getElementById('android').hidden = true;
+    if (android) {
+      document.getElementById('ios').hidden = true;
+      document.getElementById('android').className = 'main';
+    }
+  </script>
+</body>
+</html>
